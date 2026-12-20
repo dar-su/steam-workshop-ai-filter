@@ -1,0 +1,26 @@
+.slop-border {
+  opacity: 0.5 !important;
+  outline: 4px solid #ff0000 !important;
+}
+
+.slop-border:hover {
+  opacity: 1 !important;
+  outline: 4px solid #ff000081 !important;
+}
+
+.slop-newfade .aspectratio_square  {
+  opacity: 1 !important;
+  filter: brightness(.15)
+}
+
+.slop-newfade .aspectratio_square:hover  {
+  opacity: 1 !important;
+  filter: brightness(.9)
+}
+
+#slop-panel div {
+  color: #ffffff;
+}
+#slop-panel {
+  background: #531414e8 !important;
+}
