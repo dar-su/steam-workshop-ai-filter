@@ -15,7 +15,7 @@ const getSlopList = async () => {
 
 		const parsed = JSON.parse(await res.text());
 
-		if (!Array.isArray(parsed)) throw new Error("unexpected shape");
+		if (!parsed.constructor == Object) throw new Error("invalid json");
 
 		await api.storage.local.set({ slops: parsed, lastUpdate: Date.now() });
 
