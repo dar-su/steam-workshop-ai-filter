@@ -1,4 +1,4 @@
-const LIST_URL = "https://raw.githubusercontent.com/dar-su/steam-workshop-ai-filter/refs/heads/main/list.json";
+const LIST_URL = "https://raw.githubusercontent.com/dar-su/steam-workshop-ai-filter/main/list.json";
 
 const CACHE_TTL = 60 * 60 * 1000; // hour
 const api = globalThis.browser ?? chrome;
