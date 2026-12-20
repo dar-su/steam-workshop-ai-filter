@@ -34,6 +34,5 @@
   "host_permissions": [
     "*://*.steamcommunity.com/*",
     "https://raw.githubusercontent.com/*",
-    "https://gist.githubusercontent.com/*"
   ]
 }
