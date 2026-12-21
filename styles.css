@@ -1,26 +1,30 @@
 .slop-border {
-  opacity: 0.5 !important;
-  outline: 4px solid #ff0000 !important;
+	opacity: 0.2 !important;
+	outline: 4px solid #ff0000 !important;
+	transition: opacity 0.2s ease-in-out;
 }
 
 .slop-border:hover {
-  opacity: 1 !important;
-  outline: 4px solid #ff000081 !important;
+	opacity: 1 !important;
+	outline: 4px solid #ff000081 !important;
+	transition: opacity 0.2s ease-in-out;
 }
 
 .slop-newfade .aspectratio_square  {
-  opacity: 1 !important;
-  filter: brightness(.15)
+	opacity: 1 !important;
+	filter: brightness(.4);
+	transition: opacity 0.2s ease-in-out, filter 0.22s ease-in-out;
 }
 
 .slop-newfade .aspectratio_square:hover  {
-  opacity: 1 !important;
-  filter: brightness(.9)
+	opacity: 1 !important;
+	filter: brightness(.9);
+	transition: opacity 0.2s ease-in-out, filter 0.22s ease-in-out;
 }
 
 #slop-panel div {
-  color: #ffffff;
+	color: #ffffff;
 }
 #slop-panel {
-  background: #531414e8 !important;
+	background: #531414e8 !important;
 }
